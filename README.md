@@ -1,29 +1,25 @@
 # 🦥 Sloth's World
 
-A cosy little 3D browser game: guide a very unhurried sloth around its room and step onto the trampoline for automatic, progressively higher bouncing.
+A browser-based **2.5D side-scrolling** sloth game. The active direction is a bright tropical greenhouse, with a pre-rendered sloth character, bouncing trampolines, platforms and collectible mangoes.
 
 ## Play
 
-- **WASD** or **arrow keys** to move.
-- On a phone or tablet, use the **virtual joystick**.
-- Walk onto the **trampoline** and the sloth bounces automatically.
-- Keep steering while airborne to hop off the trampoline.
+- **A / D** or **← / →** to walk left or right.
+- **Space / W / ↑** to jump.
+- On touch devices, use the on-screen movement and jump buttons.
+- Landing on a trampoline makes the sloth bounce automatically.
+- Collect all the mangoes. Use the **↻** button to restart.
 
-## Run
+## Versions
 
-No build step and no game engine installation required. This prototype is a single static `index.html` using [Three.js](https://threejs.org/) from a CDN.
+- `index.html` routes to **`greenhouse-v2.html`**, now the active/default experience.
+- `greenhouse-v2.html` is the current 2.5D greenhouse redesign.
+- `greenhouse-sprites.html` and `greenhouse.html` are earlier 2.5D prototypes kept for reference.
 
-For local development, use a static HTTP server (e.g. `python3 -m http.server 8000`) and open `http://localhost:8000`.
+The **original 3D room is no longer the homepage or an active game version**. It is still recoverable from Git history if needed.
 
-To publish, connect this repository to Netlify with **no build command** and the **repository root** as the publish directory. Alternatively, enable GitHub Pages for `main` / `/ (root)` in repository settings.
+## Hosting
 
-## Prototype features
+No build step is required. The game uses Three.js from a CDN and can deploy on Netlify or GitHub Pages as a static site. Set the publish directory to the repository root.
 
-- Orthographic, Zelda-inspired camera and lighting
-- Cute GLB sloth character (`cute_sloth.glb`) and a decorated room
-- Soft shadows, furniture, plants and a couple of suitably slow motivational signs
-- Floor-inset trampoline with physics-based bounce and air steering (no step to climb)
-- Collision detection for room boundaries, armchair, bookshelf and plant pots, with wall sliding
-- Mobile touch controls and responsive layout
-
-Built as a small, approachable foundation for further iterations.
+The visual design and character animations remain work in progress.
